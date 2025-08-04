@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cs6b4as7avinb"]
+
+[ext_resource type="Script" path="res://scripts/ingame_setting.gd" id="1_d2ouy"]
+[ext_resource type="Texture2D" uid="uid://caftugfnvq2t1" path="res://assets/sprites/house_button.png" id="2_evuka"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_d2ouy")
+
+[node name="HomeButton" type="TextureButton" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.0
+offset_bottom = 64.0
+grow_horizontal = 0
+texture_normal = ExtResource("2_evuka")

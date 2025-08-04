@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://chehdh1qsmba4"]
+
+[ext_resource type="Script" path="res://scripts/exclamation_block.gd" id="1_cr7wt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5s2bl"]
+size = Vector2(16, 16)
+
+[node name="magic_block" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_cr7wt")
+
+[node name="EB_collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_5s2bl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

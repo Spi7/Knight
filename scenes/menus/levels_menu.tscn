@@ -1,0 +1,213 @@
+[gd_scene load_steps=18 format=3 uid="uid://u4al6mygwb1o"]
+
+[ext_resource type="Texture2D" uid="uid://285qksgsw1cx" path="res://assets/sprites/level_menu_bg_withlvl.png" id="1_6hwv8"]
+[ext_resource type="Script" path="res://scripts/levels_menu.gd" id="1_yasmp"]
+[ext_resource type="Texture2D" uid="uid://caftugfnvq2t1" path="res://assets/sprites/house_button.png" id="2_30q0k"]
+[ext_resource type="Texture2D" uid="uid://dkpid2a7ihqdq" path="res://assets/sprites/lvls_sprite.png" id="2_v52g3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8xau"]
+atlas = ExtResource("2_30q0k")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1e5p"]
+region = Rect2(0, 0, 558, 237)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyccb"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(96, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_272ka"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(472, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_auug1"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(192, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kh1y4"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(472, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iw7ee"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(288, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trkiw"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(384, 32, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ve81g"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(0, 128, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf5u2"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(96, 128, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0f8i"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(192, 128, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iop1u"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(288, 128, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghj7r"]
+atlas = ExtResource("2_v52g3")
+region = Rect2(384, 128, 80, 80)
+
+[node name="Levels_Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yasmp")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_6hwv8")
+expand_mode = 2
+
+[node name="Header" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 70.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Header"]
+layout_mode = 2
+alignment = 2
+
+[node name="Home_Button" type="TextureButton" parent="Header/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_i8xau")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.125
+anchor_top = 0.22
+anchor_right = 0.875
+anchor_bottom = 0.88
+offset_left = -32.0
+offset_top = 0.359993
+offset_bottom = 0.76001
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="MarginContainer/Header"]
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_s1e5p")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 55
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="Lvl1" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_iyccb")
+texture_disabled = SubResource("AtlasTexture_272ka")
+
+[node name="Separator" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Lvl2" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_auug1")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator2" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Lvl3" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_iw7ee")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator3" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Lvl4" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_trkiw")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator4" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Lvl5" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_ve81g")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="Lvl6" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_pf5u2")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="Lvl7" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_e0f8i")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator2" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="Lvl8" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_iop1u")
+texture_disabled = SubResource("AtlasTexture_kh1y4")
+
+[node name="Separator3" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="Lvl9" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = SubResource("AtlasTexture_ghj7r")
+texture_disabled = SubResource("AtlasTexture_kh1y4")

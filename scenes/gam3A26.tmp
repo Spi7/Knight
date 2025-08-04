@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://clcf5xwe78h6n"]
+
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="1_q5842"]
+[ext_resource type="FontFile" uid="uid://diookchocqos8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_dlvxy"]
+[ext_resource type="PackedScene" uid="uid://bkduekxflyy1j" path="res://scenes/levels/level_1.tscn" id="3_yx4gy"]
+
+[node name="Game" type="Node2D"]
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("1_q5842")
+
+[node name="score_label" type="Label" parent="GameManager"]
+offset_left = 930.0
+offset_top = -77.0
+offset_right = 1012.0
+offset_bottom = -47.0
+theme_override_fonts/font = ExtResource("2_dlvxy")
+theme_override_font_sizes/font_size = 8
+text = "You collected X coins"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="level1" parent="." instance=ExtResource("3_yx4gy")]
+position = Vector2(2, 9)
